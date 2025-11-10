@@ -28,9 +28,11 @@ Choisir la méthode `HTTP (GET, POST, PUT, DELETE)`.
 
 Entrer l’URL complète de l’endpoint : 
 ```bash
-- http://localhost:3000/projects. (Pour la liste des projets soumis)
-- http://localhost:3000/api/projects/<id-du-projet>/grade. (Permettre à un professeur de noter un projet)
-- http://localhost:3000/projects/course/<nom-du-cours>. (Filtre par nom de cours)
+- GET http://localhost:3000/projects. (Pour la liste des projets soumis)
+- POST http://localhost:3000/api/projects/<id-du-projet>/grade. (Permettre à un professeur de noter un projet)
+- GET http://localhost:3000/projects/course/<nom-du-cours>. (Filtre par nom de cours)
+- DELETE http://localhost:3000/projects/<id-du-projet>. (Supprimer un projet grâce à son id)
+
 ```
 
 Cliquer sur Send.
