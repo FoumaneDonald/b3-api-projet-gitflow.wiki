@@ -52,14 +52,14 @@ ProjetAPI/
 
 Utiliser les commandes suivantes pour gérer les conflits : 
 ```bash
-git fetch origin
-git merge develop
+   git fetch origin
+   git merge develop
 ```
 
 # Résoudre les conflits
 Les suivantes pour résoudre ces conflits :
 ```bash
-git add .
-git commit
-git push
+   git add .
+   git commit
+   git push
 ```
