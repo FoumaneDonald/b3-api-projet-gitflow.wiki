@@ -9,8 +9,15 @@ Avant de commencer, assurez-vous d’avoir installé :
 
 ---
 
-## 🚀 Étapes d’installation (Lead)
-1. Créez le dossier du projet :
-   ```bash
-   mkdir ProjetAPI && cd ProjetAPI
+## 🚀 Étapes d’installation et éxécution
+Le clône du projet : 
+git clone https://github.com/FoumaneDonald/b3-api-projet-gitflow
+cd <nom_du_dossier>
+
+L'installation des dépendances : 
+npm install 
+
+Le lancement en mode développement : 
+npm run dev 
+
 
