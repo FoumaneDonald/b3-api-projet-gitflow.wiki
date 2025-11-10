@@ -16,9 +16,11 @@ git clone https://github.com/FoumaneDonald/b3-api-projet-gitflow
 cd <nom_du_dossier>
 
 L'installation des dépendances : 
+```bash
 npm install 
 
 Le lancement en mode développement : 
+```bash
 npm run dev 
 
 
