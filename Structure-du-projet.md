@@ -29,15 +29,20 @@ ProjetAPI/
 ## 🔀 Workflow de Développement
 
 1. Se placer sur `develop` via les commandes : 
+```bash
    git switch develop
    git pull origin develop
+```
 
 2. Créer une branche pour une nouvelle fonctionnalité : 
+```bash
    git switch -c feature/add-post-project
-
+``` 
 3. Coder la fonctionnalité en question 
 4. Effectuer un commit avec un message clair : 
+```bash
    git commit -m "Feat: POST /projects (fixes #1)"
+```
 
 5. Pousser et ouvrir une Pull Request vers la branche de base `develop`
 6. Pour chaque Pull Request, choisir deux reviewers dans le groupe 
@@ -46,12 +51,15 @@ ProjetAPI/
 ## ⚔️ Gestion des Conflits
 
 Utiliser les commandes suivantes pour gérer les conflits : 
+```bash
 git fetch origin
 git merge develop
+```
 
 # Résoudre les conflits
-
 Les suivantes pour résoudre ces conflits :
+```bash
 git add .
 git commit
 git push
+```
