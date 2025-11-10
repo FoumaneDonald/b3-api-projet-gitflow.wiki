@@ -17,7 +17,7 @@ Dans le terminal, à la racine du projet :
 npm install
 npm run dev
 
-## 2. Utiliser Postman
+### 2. Utiliser Postman
 
 Ouvrir Postman.
 
