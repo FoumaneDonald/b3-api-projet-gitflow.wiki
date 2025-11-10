@@ -41,7 +41,7 @@ ProjetAPI/
 3. Coder la fonctionnalité en question 
 4. Effectuer un commit avec un message clair : 
 ```bash
-   git commit -m "Feat: POST /projects (fixes #1)"
+   git commit -m "Feat: POST /projects(fixes #1)"
 ```
 
 5. Pousser et ouvrir une Pull Request vers la branche de base `develop`
