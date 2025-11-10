@@ -1,7 +1,7 @@
 # 🧱 Structure du Projet et Git Flow
 
 ## 📂 Arborescence type
-
+```bash
 ProjetAPI/
 ├── src/
 │ ├── routes/
@@ -16,6 +16,7 @@ ProjetAPI/
 └── workflows/
 ├── ci.yml
 └── llm-review.yml
+```
 
 ## 🌿 Git Flow – Organisation des branches
 
