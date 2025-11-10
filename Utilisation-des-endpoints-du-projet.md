@@ -30,7 +30,7 @@ Entrer l’URL complète de l’endpoint :
 ```bash
 - http://localhost:3000/projects. (Pour la liste des projets soumis)
 - http://localhost:3000/api/projects/<id-du-projet>/grade. (Permettre à un professeur de noter un projet)
-- http://localhost:3000/api/projects/course/<nom-du-cours>. (Filtre par nom de cours)
+- http://localhost:3000/projects/course/<nom-du-cours>. (Filtre par nom de cours)
 ```
 
 Cliquer sur Send.
