@@ -5,7 +5,7 @@ Il inclut des instructions pas-à-pas pour Postman et des exemples curl pour la 
 
 
 
-## ⚙️ 1. Préparer l’environnement
+## ⚙️ Préparer l’environnement
 
 ### Installer Postman
 1. Télécharger Postman : [https://www.postman.com/downloads/](https://www.postman.com/downloads/)  
@@ -18,7 +18,7 @@ npm install
 npm run dev
 ```
 
-### 2. Utiliser Postman
+### Utiliser Postman
 
 Ouvrir Postman.
 
@@ -30,7 +30,7 @@ Entrer l’URL complète de l’endpoint :
 ```bash
 - http://localhost:3000/projects. (Pour la liste des projets soumis)
 - http://localhost:3000/api/projects/<id-du-projet>/grade. (Permettre à un professeur de noter un projet)
-- http://localhost:3000/api/projects/<id-du-projet>/grade. (
+- http://localhost:3000/api/projects/course/<nom-du-cours>. (Filtre par nom de cours)
 ```
 
 Cliquer sur Send.
