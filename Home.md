@@ -42,3 +42,13 @@ Les données sont enregistrées dans un fichier `db.json` situé à la racine du
 | PUT /projects/:id/grade | Noter un projet |
 | DELETE /projects/:id | Supprimer une soumission |
 | GET /projects/course/:courseName | Lister les projets d’un cours |
+
+## 🗂️ Structure du Wiki
+
+1. [Installation](Installation)  
+2. [Structure du Projet](Structure_du_Projet)  
+3. [Utilisation de l’API](Utilisation_API)  
+4. [Workflow DevOps](Workflow_DevOps)  
+5. [Collaboration GitHub](Collaboration_GitHub)  
+6. [Release](Release)  
+7. [Annexes](Annexes)
