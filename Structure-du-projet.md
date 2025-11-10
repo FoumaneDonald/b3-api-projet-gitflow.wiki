@@ -2,7 +2,6 @@
 
 ## 📂 Arborescence type
 
-### Option TypeScript :
 ProjetAPI/
 ├── src/
 │ ├── routes/
@@ -56,7 +55,7 @@ Utiliser les commandes suivantes pour gérer les conflits :
    git merge develop
 ```
 
-# Résoudre les conflits
+## Résoudre les conflits
 Les suivantes pour résoudre ces conflits :
 ```bash
    git add .
