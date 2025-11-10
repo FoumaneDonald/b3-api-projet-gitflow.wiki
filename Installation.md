@@ -11,6 +11,7 @@ Avant de commencer, assurez-vous d’avoir installé :
 
 ## 🚀 Étapes d’installation et éxécution
 Le clône du projet : 
+```bash
 git clone https://github.com/FoumaneDonald/b3-api-projet-gitflow
 cd <nom_du_dossier>
 
