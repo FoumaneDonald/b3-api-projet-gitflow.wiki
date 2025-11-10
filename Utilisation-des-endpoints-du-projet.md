@@ -5,7 +5,7 @@ Il inclut des instructions pas-à-pas pour Postman et des exemples curl pour la 
 
 
 
-## ⚙️ Préparer l’environnement
+## Préparer l’environnement
 
 ### Installer Postman
 1. Télécharger Postman : [https://www.postman.com/downloads/](https://www.postman.com/downloads/)  
@@ -29,9 +29,10 @@ Choisir la méthode `HTTP (GET, POST, PUT, DELETE)`.
 Entrer l’URL complète de l’endpoint : 
 ```bash
 - GET http://localhost:3000/projects. (Pour la liste des projets soumis)
-- POST http://localhost:3000/api/projects/<id-du-projet>/grade. (Permettre à un professeur de noter un projet)
+- PUT http://localhost:3000/api/projects/<id-du-projet>/grade. (Permettre à un professeur de noter un projet)
 - GET http://localhost:3000/projects/course/<nom-du-cours>. (Filtre par nom de cours)
 - DELETE http://localhost:3000/projects/<id-du-projet>. (Supprimer un projet grâce à son id)
+- GET http://localhost:3000/projects/<id-du-projet>. (Voir les détails d'un projet grâce à son id) 
 
 ```
 
